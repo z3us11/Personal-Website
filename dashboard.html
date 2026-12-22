@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dashboard — Portfolio</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <div class="page-frame">
+    <header class="navbar">
+      <div class="nav-container">
+        <a href="index.html" class="logo">LOGO</a>
+
+        <button class="hamburger" id="hamburger" aria-label="Toggle navigation" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <nav class="nav-menu" id="nav-menu" aria-label="Main navigation">
+          <ul class="nav-links" id="nav-links">
+            <span class="nav-indicator" id="nav-indicator" aria-hidden="true"></span>
+            <li><a href="index.html" class="nav-link" data-page="home">Home</a></li>
+            <li><a href="about.html" class="nav-link" data-page="about">About</a></li>
+            <li><a href="dashboard.html" class="nav-link active" data-page="dashboard">Dashboard</a></li>
+            <li><a href="contact.html" class="nav-link" data-page="contact">Contact</a></li>
+          </ul>
+          <a href="contact.html" class="btn-contact">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="page-content dashboard-layout">
+      <!-- Dashboard Sidebar (Flexbox column) -->
+      <aside class="dashboard-sidebar" aria-label="Dashboard navigation">
+        <h3>MENU</h3>
+        <ul class="sidebar-nav">
+          <li><a href="#overview" class="active-side">Overview</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#activity">Activity</a></li>
+          <li><a href="#notifications">Notifications</a></li>
+        </ul>
+      </aside>
+
+      <!-- Dashboard Main Content -->
+      <div class="dashboard-main">
+        <section id="overview" class="dash-header">
+          <h2>DASHBOARD OVERVIEW</h2>
+          <p>Quick summary of portfolio projects, lab experiments, and recent updates.</p>
+        </section>
+
+        <!-- Stats Cards (CSS Grid) -->
+        <section class="stats-grid" aria-label="Key statistics">
+          <article class="stat-card">
+            <span class="stat-label">Experience</span>
+            <strong class="stat-value">4+ yrs</strong>
+          </article>
+          <article class="stat-card">
+            <span class="stat-label">Experiments Done</span>
+            <strong class="stat-value">5 / 5</strong>
+          </article>
+          <article class="stat-card">
+            <span class="stat-label">Active Projects</span>
+            <strong class="stat-value">2</strong>
+          </article>
+          <article class="stat-card">
+            <span class="stat-label">Published Games</span>
+            <strong class="stat-value">1</strong>
+          </article>
+        </section>
+
+        <!-- Content Cards (CSS Grid) -->
+        <section class="dash-content-grid">
+          <article id="projects" class="dash-card">
+            <h3>Active Projects</h3>
+            <ul class="simple-list">
+              <li>2D Pirate Coin-Toss Battler (Unity)</li>
+              <li>Football Free-Kick Prototype (Unity)</li>
+              <li>Personal Portfolio Website (HTML/CSS/JS)</li>
+            </ul>
+          </article>
+
+          <article id="activity" class="dash-card">
+            <h3>Recent Activity</h3>
+            <ul class="simple-list">
+              <li>Completed Experiment 5 Dashboard layout</li>
+              <li>Updated Contact page with semantic fieldsets</li>
+              <li>Added responsive media queries for mobile</li>
+            </ul>
+          </article>
+
+          <article id="notifications" class="dash-card">
+            <h3>Notifications</h3>
+            <ul class="simple-list">
+              <li>Remember to commit &amp; push each experiment to GitHub</li>
+              <li>Attach browser screenshots for Experiments 1–5</li>
+            </ul>
+          </article>
+
+          <article class="dash-card">
+            <h3>Profile Summary</h3>
+            <p>Unity Game Developer &amp; CS Educator focused on modular UI, rapid prototyping, and web engineering.</p>
+            <a href="about.html" class="inline-link">View full profile →</a>
+          </article>
+        </section>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <p>&copy; 2026 Personal Portfolio. Built with semantic HTML5, Flexbox, and CSS Grid.</p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

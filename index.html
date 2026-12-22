@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Home — Portfolio</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <div class="page-frame">
+    <header class="navbar">
+      <div class="nav-container">
+        <a href="index.html" class="logo">LOGO</a>
+
+        <button class="hamburger" id="hamburger" aria-label="Toggle navigation" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <nav class="nav-menu" id="nav-menu" aria-label="Main navigation">
+          <ul class="nav-links" id="nav-links">
+            <span class="nav-indicator" id="nav-indicator" aria-hidden="true"></span>
+            <li><a href="index.html" class="nav-link active" data-page="home">Home</a></li>
+            <li><a href="about.html" class="nav-link" data-page="about">About</a></li>
+            <li><a href="dashboard.html" class="nav-link" data-page="dashboard">Dashboard</a></li>
+            <li><a href="contact.html" class="nav-link" data-page="contact">Contact</a></li>
+          </ul>
+          <a href="contact.html" class="btn-contact">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="page-content">
+      <!-- Hero Section -->
+      <section class="hero wireframe-section">
+        <h1>HEADLINE</h1>
+        <p>Unity Game Developer with 4+ years building mobile, web, and PC games.</p>
+        <a href="contact.html" class="btn-outline">GET STARTED</a>
+      </section>
+
+      <!-- Our Services (3-Column Grid) -->
+      <section id="services" class="services wireframe-section">
+        <h2>OUR SERVICES</h2>
+        <div class="services-grid">
+          <article class="service-card">
+            <div class="wireframe-box"></div>
+            <h3>Game Architecture</h3>
+            <p>Modular Unity systems and ScriptableObject-driven progression.</p>
+          </article>
+          <article class="service-card">
+            <div class="wireframe-box"></div>
+            <h3>Unity UI &amp; Web</h3>
+            <p>Responsive interfaces for mobile, PC, and front-end web projects.</p>
+          </article>
+          <article class="service-card">
+            <div class="wireframe-box"></div>
+            <h3>Prototyping &amp; Teaching</h3>
+            <p>Rapid gameplay prototypes, labs, and technical courseware.</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- Profile + Sidebar Row (Matches Experiment 1 & 2) -->
+      <section class="split-row wireframe-section">
+        <article class="split-cell split-with-box">
+          <div class="wireframe-box small-box"></div>
+          <div class="line-group">
+            <h3>Featured Post</h3>
+            <p>Building a spatial grid inventory system in Unity UI with overlap detection.</p>
+          </div>
+        </article>
+
+        <aside class="split-cell sidebar-cell">
+          <h3>Interests &amp; Links</h3>
+          <ul class="simple-list">
+            <li>Game Design &amp; Mechanics</li>
+            <li>2D Pixel Art Sprites</li>
+            <li>Front-End Web Engineering</li>
+            <li><a href="dashboard.html" class="inline-link">Open Dashboard →</a></li>
+          </ul>
+        </aside>
+      </section>
+
+      <!-- About Us + Location Row -->
+      <section class="split-row wireframe-section">
+        <article class="split-cell about-preview">
+          <h3>ABOUT ME</h3>
+          <p>Based in Bengaluru, building games across mobile, web, and PC platforms.</p>
+          <a href="about.html" class="inline-link">Read more →</a>
+        </article>
+        <div class="split-cell map-cell">
+          <div class="map-placeholder" aria-label="Bengaluru Location Map Placeholder">
+            <div class="map-pin"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Bottom Contact Strip -->
+      <section class="contact-strip wireframe-section no-bottom-border">
+        <h2>CONNECT WITH ME</h2>
+        <form class="quick-form" id="quick-form">
+          <div class="quick-input-group">
+            <label for="quick-email" class="sr-only">Email address</label>
+            <input type="email" id="quick-email" placeholder="Your email address" required />
+          </div>
+          <button type="submit" class="btn-outline">SEND</button>
+        </form>
+        <p class="form-note" id="quick-form-note"></p>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>&copy; 2026 Personal Portfolio. Built with semantic HTML5, Flexbox, and CSS Grid.</p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
